@@ -1,0 +1,11 @@
+.chatgpt-integration {
+  text-align: center;
+  margin: 20px 0;
+}
+.chatgpt-integration h2 { font-size: 24px; }
+.chatgpt-integration button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white; border: none; cursor: pointer;
+}
+.chatgpt-integration button:hover { background-color: #45a049; }
